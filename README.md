@@ -26,7 +26,7 @@
 ## How to Run
 
 ```bash
-git clone https://github.com/Lakog9/pharma-demand-forecasting
+git clone https://github.com/pkogios/pharma-demand-forecasting
 cd pharma-demand-forecasting
 python -m venv venv && source venv/bin/activate
 pip install -r requirements.txt
